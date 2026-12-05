@@ -1244,7 +1244,7 @@ __metadata:
     husky: "npm:^9.1.7"
     listr2: "npm:^11.4.1"
     pinst: "npm:^3.0.0"
-    remeda: "npm:^2.62.2"
+    remeda: "npm:^2.62.4"
     sort-package-json: "npm:^4.1.0"
     ts-pattern: "npm:^5.9.2"
     tsx: "npm:^4.23.15"
@@ -1986,10 +1986,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"remeda@npm:^2.62.2":
-  version: 2.62.2
-  resolution: "remeda@npm:2.62.2"
-  checksum: 10c0/bb74de580a63fd19e5fd8047538bfd37147d2d225d0d0cfcb137f6b442719d4fb628a28410eb6c0665f026a39e24b652062ba6b3e29286d939854240bfa945ce
+"remeda@npm:^2.62.4":
+  version: 2.62.4
+  resolution: "remeda@npm:2.62.4"
+  checksum: 10c0/7e502325a64d5af3b4d9ea6457b2ca8173504f3d3206b2a56661dcf594cb6e44a5526a0a196fe853934c1d789124d4944a1162558c7e059667630ab3aa005407
   languageName: node
   linkType: hard
 
