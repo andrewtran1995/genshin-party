@@ -5,22 +5,6 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@ark/schema@npm:0.56.9":
-  version: 0.56.9
-  resolution: "@ark/schema@npm:0.56.9"
-  dependencies:
-    "@ark/util": "npm:0.56.9"
-  checksum: 10c0/2ca60f319ee68615bff551a0b387746393624080e0c4fcea4d5c39127b9b389d7cc1067bce99fd9bfd91f4c74ab9fe9d210602144a93e34276eb9b244028347b
-  languageName: node
-  linkType: hard
-
-"@ark/util@npm:0.56.9":
-  version: 0.56.9
-  resolution: "@ark/util@npm:0.56.9"
-  checksum: 10c0/9d41d41a8b13d372db704562fbca80c0a19f499ee8485019faa73dfb3131515856b257b9a4325faae58bef3667f44c0a3866cce13b997abd24d9a4ed8bc51edb
-  languageName: node
-  linkType: hard
-
 "@biomejs/biome@npm:^2.6.10":
   version: 2.6.10
   resolution: "@biomejs/biome@npm:2.6.10"
@@ -748,23 +732,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"arkregex@npm:0.0.15":
-  version: 0.0.15
-  resolution: "arkregex@npm:0.0.15"
-  dependencies:
-    "@ark/util": "npm:0.56.9"
-  checksum: 10c0/08b8ea16febd1bd5b00b883ff76c6f7f178266ce773cf63e4e629f494c8b40fc7a3510c1ece02086c2b2647577bde4c3304456e1800f94f8022c7967d85a1ad7
-  languageName: node
-  linkType: hard
-
-"arktype@npm:^2.2.10":
-  version: 2.2.10
-  resolution: "arktype@npm:2.2.10"
-  dependencies:
-    "@ark/schema": "npm:0.56.9"
-    "@ark/util": "npm:0.56.9"
-    arkregex: "npm:0.0.15"
-  checksum: 10c0/a57db28a318df7d1f1a8a89dd38ed4e07502b082f43e0a3c96e655896837b81131d84c919ea34aadbd17040398097bda2779044b90276787dd302066ff3872a0
+"arktype@npm:^3.0.2":
+  version: 3.0.2
+  resolution: "arktype@npm:3.0.2"
+  bin:
+    ark: out/cli.js
+  checksum: 10c0/3db17de51c01e3e1a6e7ae9df9ea847e925d16b8db463bc5cb444b68e370849cd72153416aa036ef7d8121e7998f74464e5cc1c89f6dc22f5b5a7a34381e2c84
   languageName: node
   linkType: hard
 
@@ -1236,7 +1209,7 @@ __metadata:
     "@inquirer/select": "npm:^5.3.1"
     "@types/node": "npm:^26.6.11"
     ansis: "npm:^4.5.0"
-    arktype: "npm:^2.2.10"
+    arktype: "npm:^3.0.2"
     commander: "npm:^15.1.0"
     dotenv: "npm:^18.0.10"
     execa: "npm:^10.2.1"
