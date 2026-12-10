@@ -1,5 +1,5 @@
 import { $ } from 'execa'
-import { beforeAll, describe, test } from 'vitest'
+import { beforeAll, describe, it } from 'vitest'
 
 describe('bin', () => {
 	beforeAll(async () => {
@@ -7,7 +7,7 @@ describe('bin', () => {
 		await $`chmod +x dist/bin.js`
 	})
 
-	test('bin', async ({ bench }) => {
+	it('bin', async ({ bench }) => {
 		await bench('bin', async () => {
 			await $`./dist/bin.js`
 		}).run()
