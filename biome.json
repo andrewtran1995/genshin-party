@@ -1,7 +1,12 @@
 {
 	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
 	"assist": {
-		"actions": { "source": { "organizeImports": "on", "useSortedKeys": "on" } }
+		"actions": {
+			"source": {
+				"organizeImports": "on",
+				"useSortedKeys": "on"
+			}
+		}
 	},
 	"files": {
 		"ignoreUnknown": false,
@@ -34,7 +39,7 @@
 		"rules": {
 			"complexity": {
 				"noExcessiveLinesPerFunction": "off",
-				"recommended": true
+				"preset": "recommended"
 			},
 			"correctness": {
 				"useImportExtensions": {
@@ -46,9 +51,9 @@
 			},
 			"performance": {
 				"noAwaitInLoops": "off",
-				"recommended": true
+				"preset": "recommended"
 			},
-			"recommended": true,
+			"preset": "recommended",
 			"security": "error",
 			"style": {
 				"noRestrictedImports": {
@@ -62,6 +67,18 @@
 			}
 		}
 	},
+	"overrides": [
+		{
+			"includes": ["**/*.bench.ts"],
+			"linter": {
+				"rules": {
+					"suspicious": {
+						"useExpect": "off"
+					}
+				}
+			}
+		}
+	],
 	"vcs": {
 		"clientKind": "git",
 		"enabled": false,
