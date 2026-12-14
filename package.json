@@ -47,7 +47,7 @@
 		"genshin-db": "^5.2.15",
 		"remeda": "^2.62.4",
 		"ts-pattern": "^5.9.2",
-		"xstate": "^5.33.4"
+		"xstate": "^5.33.5"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
