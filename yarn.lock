@@ -307,67 +307,67 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@inquirer/ansi@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "@inquirer/ansi@npm:2.1.1"
-  checksum: 10c0/9da2e3de52f486b64070f7d6b8bbf9ce3630e4cf5246626010d46ee9cbf785ebe715695645b2a657d11a8ab4aa3f69389f5f7bbc3b0c6f5580211868e1edd49d
+"@inquirer/ansi@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@inquirer/ansi@npm:3.0.0"
+  checksum: 10c0/f693f7221c893f7b8527e75a18ecb7d1eb1b11233193aec46a2ce339dd1cc2f8c473cba4d352de8d0a14ec74760982430a8ce2511bfe5894d091c63969f8adc8
   languageName: node
   linkType: hard
 
-"@inquirer/core@npm:^12.1.1":
-  version: 12.1.1
-  resolution: "@inquirer/core@npm:12.1.1"
+"@inquirer/core@npm:^13.0.0":
+  version: 13.0.0
+  resolution: "@inquirer/core@npm:13.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.1"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.1"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
     cli-width: "npm:^4.1.0"
     fast-string-width: "npm:^3.0.2"
     fast-wrap-ansi: "npm:^0.2.0"
-    mute-stream: "npm:^3.0.0"
+    mute-stream: "npm:^4.0.0"
     signal-exit: "npm:^4.1.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/f558ee0c58afeb7efba63bf497d4ba4a40ca18e3246c02b1b586775efb52331e224052cd1683131e37913e5297aa40362a4e31e1691c9ace737a42df00038acf
+  checksum: 10c0/6b29daa6ab3873f028789ec87c514b42e91331ce9703da139b1d7ae1f04de25311b68b68ef38f248aed4e92b19c19fd6f1da6ec5e994746c30c0e4364847cb59
   languageName: node
   linkType: hard
 
-"@inquirer/figures@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "@inquirer/figures@npm:2.1.1"
-  checksum: 10c0/44a4de8f981499bdb5df3064c9ae12185ae7a0619afecbb130c195a7b3f02b9e433350b25122c990e9b9a1a8e2ce47bd9ca1dd070b7a545a88f53388a30fdcb0
+"@inquirer/figures@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@inquirer/figures@npm:3.0.0"
+  checksum: 10c0/752469cc40c08cfe3a52075991adfccedac4fc45a026d0de0fa9dfbbb1d952c4d42a7e98281ecb34159351d0db54b721f64fef0716552edd45dcbab15de4c2b7
   languageName: node
   linkType: hard
 
-"@inquirer/select@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@inquirer/select@npm:5.3.1"
+"@inquirer/select@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/select@npm:6.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.1"
-    "@inquirer/core": "npm:^12.1.1"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.1"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/2c515f4f08e0b937c73fff3e644e88a8c1cb07073e71c0da7c011a6b3f3dc4d81d382648091e23b94c3ac881520c147afef2335f76cb96d24c8dd2380b168e07
+  checksum: 10c0/fdff2ce1e7f0fda4e064b8358f5eeb48a7922420923120869bf9ae304a0810054b9ef26761b574363561187e901c7be3ff00dc0e30b8e292c4c051cc0fa647a1
   languageName: node
   linkType: hard
 
-"@inquirer/type@npm:4.3.1":
-  version: 4.3.1
-  resolution: "@inquirer/type@npm:4.3.1"
+"@inquirer/type@npm:5.0.0":
+  version: 5.0.0
+  resolution: "@inquirer/type@npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/331460609df540c10ae123ccbe239ca5cb788f70069765711bd71d29d3f40d42ca231704d83e37a144450a697ea9cd76d4025befd1b60890598a1427a845eada
+  checksum: 10c0/238ff0ec61cae2083de0780a0eadbf7e009a392d51614ea2c43f10192780d3cfc3ee0c80ac5e76aaccbc4eb9c40a98575bc2f965212f471c717d26b1228f5f50
   languageName: node
   linkType: hard
 
@@ -967,7 +967,7 @@ __metadata:
   dependencies:
     "@biomejs/biome": "npm:^2.6.10"
     "@commander-js/extra-typings": "npm:^15.1.0"
-    "@inquirer/select": "npm:^5.3.1"
+    "@inquirer/select": "npm:^6.0.0"
     "@types/node": "npm:^26.6.12"
     ansis: "npm:^4.5.0"
     arktype: "npm:^3.0.6"
@@ -1246,10 +1246,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mute-stream@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "mute-stream@npm:3.0.0"
-  checksum: 10c0/12cdb36a101694c7a6b296632e6d93a30b74401873cf7507c88861441a090c71c77a58f213acadad03bc0c8fa186639dec99d68a14497773a8744320c136e701
+"mute-stream@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "mute-stream@npm:4.0.0"
+  checksum: 10c0/2c7c9a3da0534ff74d335ed64f5d76165773504d6c8ad6237639cf90f42103ab80b578c54318d869f5ae8bc7e9e2a65f1c11597892946090835969f1a42543bb
   languageName: node
   linkType: hard
 
