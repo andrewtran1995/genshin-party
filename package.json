@@ -41,7 +41,7 @@
 		"@commander-js/extra-typings": "^15.1.0",
 		"@inquirer/select": "^6.0.0",
 		"ansis": "^4.5.0",
-		"arktype": "^3.0.6",
+		"arktype": "^3.0.10",
 		"commander": "^15.1.0",
 		"dotenv": "^18.0.10",
 		"genshin-db": "^5.2.15",

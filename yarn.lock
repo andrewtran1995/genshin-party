@@ -647,12 +647,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"arktype@npm:^3.0.6":
-  version: 3.0.6
-  resolution: "arktype@npm:3.0.6"
+"arktype@npm:^3.0.10":
+  version: 3.0.10
+  resolution: "arktype@npm:3.0.10"
   bin:
     ark: out/cli.js
-  checksum: 10c0/74d52f544e9da3c9a64afb9e1efc877d7add4f15411adb85ba11af5c02010fcaf328468b4b3fed898d9b8c051449b1bc9cd262eba37534e89bae2726f613ef66
+  checksum: 10c0/df5618d4e5fc2ae9bfb215a8ff425e62d11dd37728be2db0536c9c4a5042164d7c197999e37372ecc379d846322131bb9d9dea4e66f08ca9f0c717f496a7222a
   languageName: node
   linkType: hard
 
@@ -970,7 +970,7 @@ __metadata:
     "@inquirer/select": "npm:^6.0.0"
     "@types/node": "npm:^26.6.12"
     ansis: "npm:^4.5.0"
-    arktype: "npm:^3.0.6"
+    arktype: "npm:^3.0.10"
     commander: "npm:^15.1.0"
     dotenv: "npm:^18.0.10"
     execa: "npm:^10.2.1"
