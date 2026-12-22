@@ -3,7 +3,8 @@
 .env
 .idea
 .vscode/
-.yarn/
+.yarn/*
+!.yarn/patches/
 .yarnrc
 build/
 dist/

@@ -1,0 +1,353 @@
+diff --git a/types/enums.d.ts b/types/enums.d.ts
+index b8837ae0f1e2ef8387c112aaee6e2714ccd9989d..18737cc4a3137dc21468dd82a29603a0d97fbb37 100644
+--- a/types/enums.d.ts
++++ b/types/enums.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export enum Language {
+ 		ChineseSimplified  = "ChineseSimplified",
+ 		ChineseTraditional = "ChineseTraditional",
+diff --git a/types/folders/achievementgroups.d.ts b/types/folders/achievementgroups.d.ts
+index 0a2ea9cde8d2d3c4f4653cc5e354b55761e42814..4a3d79d13409b6fe3a96e46101959ca2c60c1347 100644
+--- a/types/folders/achievementgroups.d.ts
++++ b/types/folders/achievementgroups.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface AchievementGroup {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/achievements.d.ts b/types/folders/achievements.d.ts
+index b6215231ca7bb708f2c89293b152e45cc86e39de..e6f07e75f8b59e38ecbb9390bb9bf00437aa4da2 100644
+--- a/types/folders/achievements.d.ts
++++ b/types/folders/achievements.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Achievement {
+ 		id: number[];
+ 		name: string;
+diff --git a/types/folders/adventureranks.d.ts b/types/folders/adventureranks.d.ts
+index be8a89b4cddea0fd3b0305d061e7f806c91bafe3..cbb2b4279d24ad401e3b087bf20fb5b2c8c16b0a 100644
+--- a/types/folders/adventureranks.d.ts
++++ b/types/folders/adventureranks.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface AdventureRank {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/animals.d.ts b/types/folders/animals.d.ts
+index 458c6faadb205d2bca404e642e36e66cc1584dc1..7b9f9ba3d89a9d4442146555aaefdc989d885280 100644
+--- a/types/folders/animals.d.ts
++++ b/types/folders/animals.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Animal {
+ 		id: number; // archive id
+ 		name: string;
+diff --git a/types/folders/artifacts.d.ts b/types/folders/artifacts.d.ts
+index 8aad2bd2d2ec9a9465e740a432e84586d36d71f7..a3bd53a9c2d6dceec8ad8f8cdfc3552d33ccb983 100644
+--- a/types/folders/artifacts.d.ts
++++ b/types/folders/artifacts.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Artifact {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/characters.d.ts b/types/folders/characters.d.ts
+index 7ed3be5e781e8430420124d5c365f634bab724f6..6e3e001cbdb136756c773ac837d5dfda27b0d142 100644
+--- a/types/folders/characters.d.ts
++++ b/types/folders/characters.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Character {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/constellations.d.ts b/types/folders/constellations.d.ts
+index e7f08ace64d30a82555186bb9418a60cf80042b7..ba00f892a29600938945364a2f69c0fd9ae64cf0 100644
+--- a/types/folders/constellations.d.ts
++++ b/types/folders/constellations.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Constellation {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/crafts.d.ts b/types/folders/crafts.d.ts
+index d96d56137a00cd610bca789fb88898889fb2fbbc..040d0d46d27e35b142cf2196d32dbcadf391d0cc 100644
+--- a/types/folders/crafts.d.ts
++++ b/types/folders/crafts.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Craft {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/domains.d.ts b/types/folders/domains.d.ts
+index f10e427fd5286f86c9dfa6ecc8fbd0d41e8f1569..a4b99c1daa510b654edd95c19576d728993f25ce 100644
+--- a/types/folders/domains.d.ts
++++ b/types/folders/domains.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Domain {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/elements.d.ts b/types/folders/elements.d.ts
+index b0ea72f13c51a17d2799c1ccdd1d69809b454e51..15421550814cdad645728d973b1d2056208cdc13 100644
+--- a/types/folders/elements.d.ts
++++ b/types/folders/elements.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Element {
+ 		name: string;
+ 		type: string;
+diff --git a/types/folders/emojis.d.ts b/types/folders/emojis.d.ts
+index 2a00eae9b876deb777e0767284fbf9a0f2376a9d..c657a013108eb967236d2ba0864fc72d69991a82 100644
+--- a/types/folders/emojis.d.ts
++++ b/types/folders/emojis.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Emoji {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/enemies.d.ts b/types/folders/enemies.d.ts
+index 089adb610c66ac3ed8c2216837375fedbba6a0fd..181d3dc7c800465f4eda31bac4d117b56c806c43 100644
+--- a/types/folders/enemies.d.ts
++++ b/types/folders/enemies.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Enemy {
+ 		id: number; // archive id
+ 		monsterId: number; // might be different from id
+diff --git a/types/folders/foods.d.ts b/types/folders/foods.d.ts
+index 05a6542fa172571b71117bce5e464d29a9ea1314..2d9ec6f64b4cf6533447f859ef0f0f9d2c1130df 100644
+--- a/types/folders/foods.d.ts
++++ b/types/folders/foods.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Food {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/geographies.d.ts b/types/folders/geographies.d.ts
+index 7715ccfb47fed8475b7f4e78c92852f4c6493385..b298ba2cc9b0ff198163ff1a8e254e17b8279635 100644
+--- a/types/folders/geographies.d.ts
++++ b/types/folders/geographies.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Geography {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/materials.d.ts b/types/folders/materials.d.ts
+index 7433cf35191f1ce4674ff6d2965a8f7b9ddc0488..90602a17801b9ed88dae00664e589aa3a7741aa3 100644
+--- a/types/folders/materials.d.ts
++++ b/types/folders/materials.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Material {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/namecards.d.ts b/types/folders/namecards.d.ts
+index 652e792a8810af70725c271abc4856be112a9206..8cab7084469666e315bd3692e188028380ccc316 100644
+--- a/types/folders/namecards.d.ts
++++ b/types/folders/namecards.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Namecard {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/outfits.d.ts b/types/folders/outfits.d.ts
+index d1abbea32bd3c6107de939e5caee734806b03fde..d10b510bc7e8dca909aaf3ee79bc1221a15e3c4a 100644
+--- a/types/folders/outfits.d.ts
++++ b/types/folders/outfits.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Outfit {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/rarity.d.ts b/types/folders/rarity.d.ts
+index 2cbf9ab233dc9b2d82c6acd84c9fb8fa3b3584b0..6b30be6e3e7fae66d6217e9c6d024c03d83d1069 100644
+--- a/types/folders/rarity.d.ts
++++ b/types/folders/rarity.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Rarity {
+ 		name: string;
+ 		emoji: string;
+diff --git a/types/folders/talentmaterialtypes.d.ts b/types/folders/talentmaterialtypes.d.ts
+index 5ca23a9c1f8f343f0a5e802a4a1c7fc9992d7152..81dc201e87134641f4df95c3c80099a7635851d4 100644
+--- a/types/folders/talentmaterialtypes.d.ts
++++ b/types/folders/talentmaterialtypes.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	//deprecated
+ 	export interface TalentMaterial { // English only
+ 		name: string;
+diff --git a/types/folders/talents.d.ts b/types/folders/talents.d.ts
+index 4c27bd0ab1f4f93bf5541d15b33857e9435292d2..df1d8b262a5ddd82bcf528795271456780726472 100644
+--- a/types/folders/talents.d.ts
++++ b/types/folders/talents.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Talent {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/tcgactioncards.d.ts b/types/folders/tcgactioncards.d.ts
+index 9dc1ba6ad87082b4b5f3a0f62f028effecc0742f..117867ce446a249429b9f0e93ba9c590e86fdbb4 100644
+--- a/types/folders/tcgactioncards.d.ts
++++ b/types/folders/tcgactioncards.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgActionCards {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgcardbacks.d.ts b/types/folders/tcgcardbacks.d.ts
+index b01dbbb6786108a47adee4fa9457b7e9b8401f7a..ac29d82498853a654890ab1e5543b1f26fb9ab8b 100644
+--- a/types/folders/tcgcardbacks.d.ts
++++ b/types/folders/tcgcardbacks.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgCardBacks {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgcardboxes.d.ts b/types/folders/tcgcardboxes.d.ts
+index 58f21a74e4c1e3642197b29da68544197dfb9a65..6de206f906773c4b79f6e014e8c884b87f543406 100644
+--- a/types/folders/tcgcardboxes.d.ts
++++ b/types/folders/tcgcardboxes.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgCardBoxes {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgcharactercards.d.ts b/types/folders/tcgcharactercards.d.ts
+index 5caa7f42a594809ec0a1c6ecaabf329ad1921142..05994f06a503f528b9a6ce64da8e6d065da3c8d7 100644
+--- a/types/folders/tcgcharactercards.d.ts
++++ b/types/folders/tcgcharactercards.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgCharacterCards {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgdetailedrules.d.ts b/types/folders/tcgdetailedrules.d.ts
+index 144ce32ad72f4a2deea44f812c605496f5655a31..e4661e77b3273af986177fe32e9096c2fb132ef2 100644
+--- a/types/folders/tcgdetailedrules.d.ts
++++ b/types/folders/tcgdetailedrules.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgDetailedRules {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgenemycards.d.ts b/types/folders/tcgenemycards.d.ts
+index eb9197b2d3af5e13e6612ae3dbf9e677a675470e..0078fd037b3b5165d2156907b687befd591483e0 100644
+--- a/types/folders/tcgenemycards.d.ts
++++ b/types/folders/tcgenemycards.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgEnemyCards {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgkeywords.d.ts b/types/folders/tcgkeywords.d.ts
+index d4ce81a3da13f1b32aba207bf81093845895c6cf..b166ca050a2f907d19cbbc3fa6a3337f23a3e750 100644
+--- a/types/folders/tcgkeywords.d.ts
++++ b/types/folders/tcgkeywords.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgKeywords {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcglevelrewards.d.ts b/types/folders/tcglevelrewards.d.ts
+index eab35a4fef038061221cb726046a8abaccbf5ee3..f1b84410cb55605f7bb11fd5086aae71ed6e71da 100644
+--- a/types/folders/tcglevelrewards.d.ts
++++ b/types/folders/tcglevelrewards.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgLevelRewards {
+ 		id: number;
+ 		name: string; // it's literally just a number
+diff --git a/types/folders/tcgstatuseffects.d.ts b/types/folders/tcgstatuseffects.d.ts
+index c537d2c4e8a1ff0018bd0141b807b29bfe8fc42c..216417360fb29dce3191bcb90760ea64e0cb7889 100644
+--- a/types/folders/tcgstatuseffects.d.ts
++++ b/types/folders/tcgstatuseffects.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgStatusEffects {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/tcgsummons.d.ts b/types/folders/tcgsummons.d.ts
+index 03454da47072a184bef126091e231489c2a311b9..d7ca38c04ed10daafc3ca7fa8d24218a48cb0d77 100644
+--- a/types/folders/tcgsummons.d.ts
++++ b/types/folders/tcgsummons.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface TcgSummons {
+ 		id: number;
+ 		name: string; // translated
+diff --git a/types/folders/voiceovers.d.ts b/types/folders/voiceovers.d.ts
+index 6acbbad491132decce8c64981ce589ceb8a6cd94..383f65b3d4167e51f963639e679ab1d3de6bf07e 100644
+--- a/types/folders/voiceovers.d.ts
++++ b/types/folders/voiceovers.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Voiceover {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/weapons.d.ts b/types/folders/weapons.d.ts
+index af75ced884c3ed9883ab8b2936cde5cbf038b9cd..695b604f7999052a9028010527fc95708a974e86 100644
+--- a/types/folders/weapons.d.ts
++++ b/types/folders/weapons.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface Weapon {
+ 		id: number;
+ 		name: string;
+diff --git a/types/folders/windgliders.d.ts b/types/folders/windgliders.d.ts
+index 5a0cee93e2871bb10070a628e8fe6d690264c9dd..6fa6061999cf44e5f760704ecf03c8912212d258 100644
+--- a/types/folders/windgliders.d.ts
++++ b/types/folders/windgliders.d.ts
+@@ -1,4 +1,4 @@
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface WindGlider {
+ 		id: number;
+ 		name: string;
+diff --git a/types/index.d.ts b/types/index.d.ts
+index ba0166179c8f663b30a017c2e48728aa6a28d86f..d823ce8a6632acf303dd3efdd75d8eea20c0ab75 100644
+--- a/types/index.d.ts
++++ b/types/index.d.ts
+@@ -36,7 +36,7 @@
+ 
+ /// <reference path="./enums.d.ts" />
+ 
+-declare module "@genshin-db/tcg" {
++declare module "genshin-db" {
+ 	export interface QueryFunction<R> {
+ 		<Q extends string, O extends QueryOptions>(query: Q, opts?: O):
+ 			(O extends { dumpResult: true }

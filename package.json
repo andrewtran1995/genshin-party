@@ -37,14 +37,17 @@
 		"test": "vitest --run --typecheck",
 		"test:watch": "vitest --typecheck"
 	},
+	"resolutions": {
+		"genshin-db@npm:^5.2.17": "patch:genshin-db@npm%3A5.2.17#~/.yarn/patches/genshin-db-npm-5.2.17-30487a7b29.patch"
+	},
 	"dependencies": {
 		"@commander-js/extra-typings": "^15.1.0",
-		"@inquirer/select": "^6.0.0",
+		"@inquirer/select": "^7.0.2",
 		"ansis": "^4.6.0",
-		"arktype": "^3.0.10",
+		"arktype": "^3.0.11",
 		"commander": "^15.1.0",
 		"dotenv": "^18.0.10",
-		"genshin-db": "^5.2.15",
+		"genshin-db": "^5.2.17",
 		"remeda": "^2.62.4",
 		"ts-pattern": "^5.9.2",
 		"xstate": "^5.33.5"
@@ -54,13 +57,13 @@
 		"@types/node": "^26.6.12",
 		"execa": "^10.2.1",
 		"husky": "^9.1.7",
-		"listr2": "^11.4.1",
+		"listr2": "^12.1.0",
 		"pinst": "^3.0.0",
-		"sort-package-json": "^4.1.0",
+		"sort-package-json": "^4.2.1",
 		"tsx": "^4.23.16",
 		"type-fest": "^6.0.3",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.2",
+		"vite": "^8.4.5",
 		"vitest": "^5.1.2"
 	},
 	"packageManager": "yarn@4.13.0",
