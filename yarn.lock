@@ -919,23 +919,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"genshin-db@npm:5.2.17":
-  version: 5.2.17
-  resolution: "genshin-db@npm:5.2.17"
+"genshin-db@npm:^5.2.18":
+  version: 5.2.18
+  resolution: "genshin-db@npm:5.2.18"
   dependencies:
     fuzzysort: "npm:^1.1.4"
     pako: "npm:^2.0.4"
-  checksum: 10c0/bc1cfa1109a7a5a57afe78f7d02cbc75c88dd24ba8d67e177ee09c99fe4996e8ea8d1f602b1428db8abe0d2433ac08b1d24dc20557b4f457f442fac124df3327
-  languageName: node
-  linkType: hard
-
-"genshin-db@patch:genshin-db@npm%3A5.2.17#~/.yarn/patches/genshin-db-npm-5.2.17-30487a7b29.patch":
-  version: 5.2.17
-  resolution: "genshin-db@patch:genshin-db@npm%3A5.2.17#~/.yarn/patches/genshin-db-npm-5.2.17-30487a7b29.patch::version=5.2.17&hash=6c153d"
-  dependencies:
-    fuzzysort: "npm:^1.1.4"
-    pako: "npm:^2.0.4"
-  checksum: 10c0/2f51207f06cb244f18a5295b80fb1bd364de801d8ecd574ffcd054546660d9415e5ccd8ed1d4998c027e5acb97d8f0a9fa74b01a5f66830fd763fe9e99f7f578
+  checksum: 10c0/914426fe413804b36638756802334f48b7044ba9b6be332140729db6941193932aa953360c8031557cbcc56d6065bd2ed83ba08e96e40b4e13feb42aa48148a0
   languageName: node
   linkType: hard
 
@@ -952,7 +942,7 @@ __metadata:
     commander: "npm:^15.1.0"
     dotenv: "npm:^18.0.10"
     execa: "npm:^10.2.1"
-    genshin-db: "npm:^5.2.17"
+    genshin-db: "npm:^5.2.18"
     husky: "npm:^9.1.7"
     listr2: "npm:^12.1.0"
     pinst: "npm:^3.0.0"
